@@ -1,0 +1,5 @@
+print("hii hemanth...!")
+print("let's,convert a character into ASCII value")
+print("now take a character")
+ch=input("enter a character:")
+print("ACSII value=",ord(ch))
